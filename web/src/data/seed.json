@@ -1,1 +1,2046 @@
-{"fiscalYearLabel": "令和8年", "yearOverview": "厚木市議会は通年会期制（会期は1月1日〜12月31日）で、定例会議は原則2月・6月・9月・12月の年4回開かれます。令和8年は第1回会議（1月21日）から第6回会議（12月定例会議、11月30日〜12月22日・開催中）まで6回の会議があり、令和9年2月定例会議は開催予定としてのみ触れています。\n2月定例会議では一般会計1,261億円（+15.6%）・総額1,993億8,153万1千円で過去最大の当初予算を賛成25・反対1で可決。9月定例会議では令和7年度決算を認定し、セーフシティあつぎ推進条例を制定しました。12月定例会議では未来へつなぐ健康づくり条例案などが審議中です。上程は議案・陳情・報告など計154件で、否決は確認できていません。\n一般質問は定例会議4回で延べ80人。代表質疑は公式通告で別区分が確認できないため、全て一般質問として扱っています。議員ごとの賛否は公式公表（議員別表決結果）があるため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。", "sessions": [{"id": "2026-01-meeting1", "name": "令和8年第1回会議", "type": "会議", "startDate": "2026-01-21", "endDate": "2026-01-21", "status": "held", "overview": "1月21日の1日会議。工事請負契約と令和7年度一般会計補正予算（第7号）の2件を審議し、補正予算は賛成24・反対3で可決されました。", "bills": [{"id": "2026-01-meeting1-1", "number": "議案第1号", "title": "工事請負契約の締結について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/50652.html"}, {"id": "2026-01-meeting1-2", "number": "議案第2号", "title": "令和7年度厚木市一般会計補正予算（第7号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/50652.html", "vote": "賛成24・反対3", "summary": "令和7年度一般会計補正予算（第7号）。", "discussion": "議員別表決結果が公式公表されており、賛成24・反対3で可決されました。"}], "questions": [], "sourceUrls": ["https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/50652.html"]}, {"id": "2026-02-meeting2", "name": "令和8年第2回会議（2月定例会議）", "type": "定例会議", "startDate": "2026-02-18", "endDate": "2026-03-17", "status": "held", "overview": "令和8年度当初予算（一般会計1,261億円・+15.6%、総額1,993億8,153万1千円で過去最大）を中心に43件を審議。一般会計予算は賛成25・反対1で可決。一般質問17人。", "bills": [{"id": "2026-02-meeting2-1", "number": "報告第1号", "title": "専決処分の報告について（令和7年度厚木市一般会計補正予算（第8号））", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html"}, {"id": "2026-02-meeting2-2", "number": "報告第2号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html"}, {"id": "2026-02-meeting2-3", "number": "報告第3号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html"}, {"id": "2026-02-meeting2-4", "number": "報告第4号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html"}, {"id": "2026-02-meeting2-5", "number": "報告第5号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html"}, {"id": "2026-02-meeting2-6", "number": "報告第6号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html"}, {"id": "2026-02-meeting2-7", "number": "議案第3号", "title": "動産の取得について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-8", "number": "議案第4号", "title": "市道路線の廃止及び認定について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-9", "number": "議案第5号", "title": "市道路線の認定について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-10", "number": "議案第6号", "title": "市道路線の廃止について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-11", "number": "議案第7号", "title": "市道路線の廃止について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-12", "number": "議案第8号", "title": "市道路線の廃止について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-13", "number": "議案第9号", "title": "令和7年度厚木市一般会計補正予算（第9号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-14", "number": "議案第10号", "title": "令和7年度厚木市公共用地取得事業特別会計補正予算（第1号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-15", "number": "議案第11号", "title": "令和7年度厚木市後期高齢者医療事業特別会計補正予算（第2号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-16", "number": "議案第12号", "title": "令和7年度厚木市国民健康保険事業特別会計補正予算（第2号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-17", "number": "議案第13号", "title": "令和7年度厚木市介護保険事業特別会計補正予算（第2号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-18", "number": "議案第14号", "title": "令和7年度厚木市病院事業会計補正予算（第3号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-19", "number": "議案第15号", "title": "令和7年度厚木市公共下水道事業会計補正予算（第4号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-20", "number": "議案第16号", "title": "厚木市行政手続条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-21", "number": "議案第17号", "title": "厚木市公告式条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-22", "number": "議案第18号", "title": "厚木市職員の勤務時間、休暇等に関する条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-23", "number": "議案第19号", "title": "厚木市職員の給与に関する条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-24", "number": "議案第20号", "title": "厚木市市税条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-25", "number": "議案第21号", "title": "厚木市子ども育成条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-26", "number": "議案第22号", "title": "厚木市国民健康保険条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html", "vote": "賛成25・反対1"}, {"id": "2026-02-meeting2-27", "number": "議案第23号", "title": "厚木市介護保険条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html", "vote": "賛成25・反対1"}, {"id": "2026-02-meeting2-28", "number": "議案第24号", "title": "厚木市営体育施設条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html", "vote": "賛成25・反対1"}, {"id": "2026-02-meeting2-29", "number": "議案第25号", "title": "厚木市建築物における駐車施設の附置に関する条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-30", "number": "議案第26号", "title": "厚木市立病院の診療費等に関する条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html", "vote": "賛成22・反対4"}, {"id": "2026-02-meeting2-31", "number": "議案第27号", "title": "令和8年度厚木市一般会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html", "vote": "賛成25・反対1（欠席1）", "summary": "令和8年度一般会計当初予算1,261億円（前年度比+170億円、+15.6%）。特別・公営企業会計を含む総額は1,993億8,153万1千円（+11.4%）で過去最大。第11次総合計画の初年度に当たります。", "discussion": "議員別表決結果では賛成25・反対1（欠席1）で可決され、全会一致ではありませんでした。反対討論の理由は会議録で未確認のため、ここでは推測で書いていません。"}, {"id": "2026-02-meeting2-32", "number": "議案第28号", "title": "令和8年度厚木市公共用地取得事業特別会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-33", "number": "議案第29号", "title": "令和8年度厚木市後期高齢者医療事業特別会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-34", "number": "議案第30号", "title": "令和8年度厚木市国民健康保険事業特別会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-35", "number": "議案第31号", "title": "令和8年度厚木市介護保険事業特別会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-36", "number": "議案第32号", "title": "令和8年度厚木市学校給食事業特別会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-37", "number": "議案第33号", "title": "令和8年度厚木市病院事業会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-38", "number": "議案第34号", "title": "令和8年度厚木市公共下水道事業会計予算", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-39", "number": "議案第35号", "title": "公平委員会委員の選任について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-40", "number": "議案第36号", "title": "令和7年度厚木市一般会計補正予算（第10号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-41", "number": "陳情第1号", "title": "高齢者の支援のための相談窓口の設置を求める陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-42", "number": "陳情第2号", "title": "広報あつぎへ高齢者施設の記事を載せることを求める陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}, {"id": "2026-02-meeting2-43", "number": "議員提出議案第1号", "title": "公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"}], "questions": [{"member": "田口孝男", "kind": "一般質問", "topic": "セーフコミュニティからセーフシティへの考え／自転車の交通安全（青切符制度）／中学校部活動の地域展開", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "髙村真和", "kind": "一般質問", "topic": "第11次厚木市総合計画（共創のまち）／バス停の上屋とベンチの設置／スマ報", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "栗山香代子", "kind": "一般質問", "topic": "世帯状況変化への対応（公営の永代供養墓）／組織体制／生活保護（最高裁判決）／学校給食施設の整備方針（南部学校給食センター）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "髙田浩", "kind": "一般質問", "topic": "厚木市定員管理方針／文化行政／学校教育／厚木市の民主主義／行政運営（過去数年の実績）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "白川美作江", "kind": "一般質問", "topic": "予防医療（HPV・新型コロナ・肺炎球菌ワクチン）／高次脳機能障害者支援／厚木市立病院・緩和ケア（緩和ケア病棟）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "渡辺貞雄", "kind": "一般質問", "topic": "タウンミーティング／自治会（消滅地区・負担軽減）／住民が高齢化した大型団地・マンション／厚木市都市農業支援センター（後継者不足）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "山口保子", "kind": "一般質問", "topic": "道路の維持管理や整備／公園の維持管理や整備／学校給食センターの維持管理や整備", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "奈良直史", "kind": "一般質問", "topic": "自治会の持続可能性（負担軽減・充て職）／選挙管理（第51回衆議院議員総選挙の総括）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "遠藤浩一", "kind": "一般質問", "topic": "災害対策（東日本大震災から15年）／市政運営（市制施行70周年から100周年に向け）／交通対策（中心市街地）／交通安全（道路交通法改正・交通反則通告制度の周知）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "高橋伸也", "kind": "一般質問", "topic": "インフルエンザ／厚木市立病院・市民からの信頼を得るための取組", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "寺岡まゆみ", "kind": "一般質問", "topic": "市内ののり面改修工事／公園緑地（あつぎこどもの森公園・つつじの丘公園・北部地区公園）／市営住宅", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "山崎由枝", "kind": "一般質問", "topic": "コミュニティ交通／誰にでも優しい市の取組（読み書きが困難な人）／発達性読み書き障害（ディスレクシア）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "髙橋知己", "kind": "一般質問", "topic": "子育て環境（第11次総合計画、子育てと就労の両立）／都市インフラ整備（交通渋滞緩和、下水道耐震化、産業用地と道路整備）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "津森英里花", "kind": "一般質問", "topic": "市民の声を届ける仕組み／教職員の働き方改革に関するアンケート", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "いわさきかずや", "kind": "一般質問", "topic": "自治体スーパーアプリ／本厚木駅周辺の中心市街地の環境浄化対策（客引き）／家庭系ごみの減量化／第51回衆議院議員総選挙（選挙事務・投票率）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "名切文梨", "kind": "一般質問", "topic": "図書館運営（読書通帳）／重大事態発生（教育行政）／厚木市立病院・患者や家族に寄り添う医療、看護", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}, {"member": "井上武", "kind": "一般質問", "topic": "複合施設あつめき／災害対策（公民館・地区市民センター、避難生活の質）／市の禁煙対策", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"}], "sourceUrls": ["https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html", "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"], "notes": "一般質問の答弁要旨はあつぎ市議会だよりに掲載されていますが、個別の転記は未実施のため、ここでは通告項目のみ掲載しています。"}, {"id": "2026-06-meeting3", "name": "令和8年第3回会議（6月定例会議）", "type": "定例会議", "startDate": "2026-06-01", "endDate": "2026-06-23", "status": "held", "overview": "補正予算・条例改正・契約・動産取得など18件を審議。平和教育に関する陳情第3号は、委員会で賛成なしとなり不採択。一般質問20人。", "bills": [{"id": "2026-06-meeting3-1", "number": "報告第7号", "title": "令和7年度厚木市一般会計継続費繰越計算書について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"}, {"id": "2026-06-meeting3-2", "number": "報告第8号", "title": "令和7年度厚木市公共下水道事業会計継続費繰越計算書について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"}, {"id": "2026-06-meeting3-3", "number": "報告第9号", "title": "令和7年度厚木市一般会計繰越明許費繰越計算書について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"}, {"id": "2026-06-meeting3-4", "number": "報告第10号", "title": "令和7年度厚木市公共下水道事業会計予算繰越計算書について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"}, {"id": "2026-06-meeting3-5", "number": "報告第11号", "title": "専決処分の報告について（厚木市市税条例及び厚木市アメリカ合衆国軍隊の構成員等が所有する軽自動車等に対する軽自動車税の種別割の賦課徴収の特例に関する条例の一部を改正する条例）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"}, {"id": "2026-06-meeting3-6", "number": "議案第37号", "title": "固定資産評価審査委員会委員の選任について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-7", "number": "議案第38号", "title": "人権擁護委員の候補者の推薦について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-8", "number": "議案第39号", "title": "人権擁護委員の候補者の推薦について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-9", "number": "議案第40号", "title": "人権擁護委員の候補者の推薦について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-10", "number": "議案第41号", "title": "人権擁護委員の候補者の推薦について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-11", "number": "議案第42号", "title": "工事請負契約の締結について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html", "discussion": "一般競争入札で応札が1事業者だった理由が問われ、理事者は人員確保の困難や中東情勢による材料確保の懸念を推察として答弁。休館期間は令和8年12月21日〜令和10年3月末で、代替施設が提示されました。賛成全員で可決。"}, {"id": "2026-06-meeting3-12", "number": "議案第43号", "title": "工事請負契約の締結について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-13", "number": "議案第44号", "title": "動産の取得について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-14", "number": "議案第45号", "title": "動産の取得について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-15", "number": "議案第46号", "title": "令和8年度厚木市一般会計補正予算（第1号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-16", "number": "議案第47号", "title": "令和8年度厚木市公共下水道事業会計補正予算（第1号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-17", "number": "議案第48号", "title": "工事請負契約の変更について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"}, {"id": "2026-06-meeting3-18", "number": "陳情第3号", "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html", "discussion": "教育委員会は過去3年の修学旅行・校外行事届等を確認し懸念ある活動はなかったと答弁。委員からは「問題が確認された際に対応すべき」「平和教育は重要で中立性・安全対策は取られている」「現場が萎縮する」との意見が相次ぎ、委員会は賛成なしで不採択すべきものとし、本会議も不採択となりました。"}], "questions": [{"member": "井上武", "kind": "一般質問", "topic": "物価高騰対策／高齢者外出支援／厚木地区における自治会館／家庭系ごみの減量化", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "川口仁", "kind": "一般質問", "topic": "中東情勢緊迫化に伴う影響／救急救命処置（救急マーク交付施設）／防災対策（自治会等による井戸設置補助）／健康づくり（妊婦歯科健康診査）／厚木市立病院・口腔ケア", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "小島まさひろ", "kind": "一般質問", "topic": "厚木市立病院・病院事業会計（電子カルテ等維持管理費用）／保護猫活動（TNR）／交通対策（新たなモビリティ、青切符）／幼児教育・保育（保育士不足）／生成AI／教育バウチャー", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "栗山香代子", "kind": "一般質問", "topic": "現本庁舎跡地等の活用（多目的アリーナ整備基本計画）／公共施設等のトイレ／国民健康保険事業（令和8年度保険料、第3期データヘルス計画）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "白川美作江", "kind": "一般質問", "topic": "健康増進（高齢者の健康寿命、ピロリ菌検査）／子育て支援（子育て世帯訪問支援、ヤングケアラー、子育て短期支援）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "田口孝男", "kind": "一般質問", "topic": "厚木市交通安全推進計画／桜の古木化", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "遠藤浩一", "kind": "一般質問", "topic": "新たな防災気象情報／防災庁／避難所運営（要配慮者、女性防災リーダー）／本庁舎敷地跡地等／民生委員・児童委員", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "堀江克己", "kind": "一般質問", "topic": "都市農業の振興／道路行政（厚木秦野道路、厚木環状3号線）／災害対策（初期対応）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "髙田浩", "kind": "一般質問", "topic": "山口市長の「まずはやりたい8つの政策」／私のこれまでの質問／市民への助成金や使用料、手数料", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "渡辺貞雄", "kind": "一般質問", "topic": "中東情勢の悪化による影響／小・中学校の統廃合", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "髙村真和", "kind": "一般質問", "topic": "ニホンザル対策／有機フッ素化合物（PFOS・PFOA）／本厚木駅周辺のバス待ち環境", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "髙橋知己", "kind": "一般質問", "topic": "都市インフラ整備（渋滞緩和、道路整備、産業用地、市民意識調査、企業等送迎車両、本厚木駅・愛甲石田駅の交通結節機能）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "山口保子", "kind": "一般質問", "topic": "消防行政（少年消防クラブ、消防イベント）／路上喫煙の防止", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "寺岡まゆみ", "kind": "一般質問", "topic": "市民相談／資源対策（ペットボトルキャップ・古布等回収変更）／こどもの昼食対応（こども食堂、長期休業期間の食事）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "髙田昌慶", "kind": "一般質問", "topic": "第11次厚木市総合計画アクションプラン／個人情報の取扱い（教育行政）／PTAの適正な運営", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "奈良直史", "kind": "一般質問", "topic": "ピロリ菌検査（中学生）／PTAの持続可能性", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "高橋伸也", "kind": "一般質問", "topic": "子育て支援事業／観光振興（神奈川工科大学建築物、飯山桜まつり・不動尻ミツマタ）／市立小学校におけるフッ化物洗口", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "津森えりか", "kind": "一般質問", "topic": "子どもの意見を生かしたまちづくり", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "いわさきかずや", "kind": "一般質問", "topic": "山口市長が掲げる「子育て・教育で選ばれるまち 厚木」（給食費無償化財源、教育バウチャー）／廃棄物の削減（市役所移転）／地域商業振興（あつぎ暮らし応援事業、自治体スーパーアプリ）／外国人住民に対する方向性／市内で急増する外国人児童・生徒", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}, {"member": "名切文梨", "kind": "一般質問", "topic": "働き方改革・AIの活用／厚木市立病院・適切な医療、看護等", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"}], "sourceUrls": ["https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"], "notes": "一般質問の答弁要旨はあつぎ市議会だよりに掲載されていますが、個別の転記は未実施のため、ここでは通告項目のみ掲載しています。"}, {"id": "2026-08-meeting4", "name": "令和8年第4回会議", "type": "会議", "startDate": "2026-08-06", "endDate": "2026-08-06", "status": "held", "overview": "8月6日の1日会議。副議長選挙で山崎由枝議員が選出され（望月真実議員から交代）、特別自治市制度に関する意見書（議員提出議案第2号）が可決されました。5件を審議。", "bills": [{"id": "2026-08-meeting4-1", "number": "報告第12号", "title": "専決処分の報告について（厚木市景観条例の一部を改正する条例）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54086.html"}, {"id": "2026-08-meeting4-2", "number": "報告第13号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54086.html"}, {"id": "2026-08-meeting4-3", "number": "報告第14号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54086.html"}, {"id": "2026-08-meeting4-4", "number": "議案第49号", "title": "動産の取得について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/54242.html", "summary": "高機能消防指令センター・消防救急デジタル無線設備機器の動産取得。取得金額10億8,350万円、納入期限は令和10年3月31日。"}, {"id": "2026-08-meeting4-5", "number": "議員提出議案第2号", "title": "特別自治市制度に関する十分な議論を尽くすことを求める意見書について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/54242.html", "summary": "横浜・川崎・相模原が目指す特別自治市制度について、周辺自治体・県全体への影響が示されないままの法制化に反対し、十分な議論を求める意見書。", "discussion": "全員賛成で可決されたと報道資料にあります。"}], "questions": [], "sourceUrls": ["https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/54242.html"]}, {"id": "2026-09-meeting5", "name": "令和8年第5回会議（9月定例会議）", "type": "定例会議", "startDate": "2026-08-27", "endDate": "2026-10-05", "status": "held", "overview": "令和7年度決算8件の認定（一般会計は歳入1,202億8,788万円・歳出1,137億9,421万円、賛成25・反対1）とセーフシティあつぎ推進条例の制定など47件を審議。陳情3件を採択し意見書を可決、8件は不採択。一般質問22人。", "bills": [{"id": "2026-09-meeting5-1", "number": "報告第15号", "title": "令和7年度厚木市一般会計継続費精算報告について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-2", "number": "報告第16号", "title": "令和7年度厚木市公共下水道事業会計継続費精算報告について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-3", "number": "報告第17号", "title": "令和3年度から令和6年度までの決算に基づく厚木市健全化判断比率の修正について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-4", "number": "報告第18号", "title": "令和7年度決算に基づく厚木市健全化判断比率について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-5", "number": "報告第19号", "title": "令和7年度決算に基づく厚木市病院事業資金不足比率について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-6", "number": "報告第20号", "title": "令和7年度決算に基づく厚木市公共下水道事業資金不足比率について", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-7", "number": "報告第21号", "title": "専決処分の報告について（工事請負契約の変更）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-8", "number": "報告第22号", "title": "専決処分の報告について（厚木市認可地縁団体印鑑条例の一部を改正する条例）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"}, {"id": "2026-09-meeting5-9", "number": "議案第50号", "title": "教育委員会委員の任命について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-10", "number": "議案第51号", "title": "教育委員会委員の任命について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-11", "number": "議案第52号", "title": "令和7年度厚木市一般会計歳入歳出決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成25・反対1", "summary": "令和7年度一般会計決算。歳入1,202億8,788万4,515円、歳出1,137億9,421万7,215円、実質収支56億9,001万6,756円。", "discussion": "決算分科会（9月17〜25日）で所管別審査が行われ、10月2日の予算決算常任委員会で質疑・討論・採決。賛成25・反対1で認定されました。"}, {"id": "2026-09-meeting5-12", "number": "議案第53号", "title": "令和7年度厚木市公共用地取得事業特別会計歳入歳出決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成25・反対1"}, {"id": "2026-09-meeting5-13", "number": "議案第54号", "title": "令和7年度厚木市後期高齢者医療事業特別会計歳入歳出決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成25・反対1"}, {"id": "2026-09-meeting5-14", "number": "議案第55号", "title": "令和7年度厚木市国民健康保険事業特別会計歳入歳出決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成25・反対1"}, {"id": "2026-09-meeting5-15", "number": "議案第56号", "title": "令和7年度厚木市介護保険事業特別会計歳入歳出決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成25・反対1"}, {"id": "2026-09-meeting5-16", "number": "議案第57号", "title": "令和7年度厚木市学校給食事業特別会計歳入歳出決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成26・反対0"}, {"id": "2026-09-meeting5-17", "number": "議案第58号", "title": "令和7年度厚木市病院事業会計決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成26・反対0"}, {"id": "2026-09-meeting5-18", "number": "議案第59号", "title": "令和7年度厚木市公共下水道事業会計決算について", "result": "認定", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成26・反対0"}, {"id": "2026-09-meeting5-19", "number": "議案第60号", "title": "セーフシティあつぎ推進条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html", "vote": "賛成26・反対0", "summary": "セーフコミュニティから「セーフシティあつぎ」へ発展的に移行し、安心安全なまちづくりを総合的・計画的に推進する条例。基本理念、市の責務、市民・関係団体の役割、推進基本計画、重点分野（けが予防・交通安全・治安・防災）等を定めます。", "discussion": "環境教育常任委員会では、制定で何が変わるか、評価の客観性とサイクル（令和10年度中間・12年度最終評価想定）、認証費用（5年で約1,300万円）の使途変更、市民への周知が問われ、理事者は連携・検証改善や活動支援への活用等を答弁。委員会は賛成全員、本会議も賛成26・反対0で可決されました。"}, {"id": "2026-09-meeting5-20", "number": "議案第61号", "title": "厚木市市税条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-21", "number": "議案第62号", "title": "厚木市立老人憩の家条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-22", "number": "議案第63号", "title": "厚木市斎場条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-23", "number": "議案第64号", "title": "厚木市住みよいまちづくり条例の一部を改正する条例について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-24", "number": "議案第65号", "title": "工事請負契約の締結について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-25", "number": "議案第66号", "title": "工事請負契約の締結について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-26", "number": "議案第67号", "title": "工事請負契約の締結について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-27", "number": "議案第68号", "title": "工事請負契約の締結について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-28", "number": "議案第69号", "title": "工事請負契約の変更について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-29", "number": "議案第70号", "title": "市道路線の認定について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-30", "number": "議案第71号", "title": "市道路線の認定について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-31", "number": "議案第72号", "title": "市道路線の認定について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-32", "number": "議案第73号", "title": "令和8年度厚木市一般会計補正予算（第2号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-33", "number": "議案第74号", "title": "令和8年度厚木市国民健康保険事業特別会計補正予算（第1号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-34", "number": "議案第75号", "title": "令和8年度厚木市介護保険事業特別会計補正予算（第1号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-35", "number": "議案第76号", "title": "令和8年度厚木市病院事業会計補正予算（第1号）", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-36", "number": "議案第77号", "title": "監査委員の選任について", "result": "同意", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-37", "number": "陳情第4号", "title": "厚木市内の奥山再生推進に関する陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-38", "number": "陳情第5号", "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める意見書を国に提出することを求める陳情", "result": "採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-39", "number": "陳情第6号", "title": "戸籍事務における請求主義の遵守及び手数料条例の適正な執行を求める陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-40", "number": "陳情第7号", "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情", "result": "採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-41", "number": "陳情第8号", "title": "地方税財政制度における新たな行政課題への的確な対応を求める意見書を国に提出することを求める陳情", "result": "採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-42", "number": "陳情第9号", "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-43", "number": "陳情第10号", "title": "消費税率を一律5％以下への引下げを求める意見書を国に提出することを求める陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-44", "number": "陳情第11号", "title": "インボイス制度の廃止並びに2割特例及び8割控除を縮小・廃止しないことを求める意見書を国に提出することを求める陳情", "result": "不採択", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-45", "number": "議員提出議案第3号", "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める意見書について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-46", "number": "議員提出議案第4号", "title": "非核三原則の尊重と堅持を求める意見書について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}, {"id": "2026-09-meeting5-47", "number": "議員提出議案第5号", "title": "地方税財政制度における新たな行政課題への的確な対応を求める意見書について", "result": "可決", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"}], "questions": [{"member": "髙橋豊", "kind": "一般質問", "topic": "市長の政治姿勢（在任期間の総括、課題、2期目への出馬）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "髙村真和", "kind": "一般質問", "topic": "幼児教育への支援／若宮公園／カーボンニュートラル／定住促進", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "栗山香代子", "kind": "一般質問", "topic": "本庁舎敷地跡地の多目的アリーナ整備／市民の移動手段の確保（地域公共交通、かなちゃんパス）／介護保険（令和9年度制度改正）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "川口仁", "kind": "一般質問", "topic": "防災対策（防災DX、防災備蓄品、防災工事費助成）／障がい者施策（医療費助成拡充）／部活動の地域展開", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "田口孝男", "kind": "一般質問", "topic": "官民連携による防災力の強化（災害協定、バス車両の避難活用）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "井上武", "kind": "一般質問", "topic": "中心市街地活性化（本厚木駅北口・南口ロータリー、寿町通り、複合施設あつめき）／カスタマーハラスメント対策／幼児教育・保育環境の充実（こども誰でも通園制度）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "望月真実", "kind": "一般質問", "topic": "住民票等申請業務におけるDX推進と市民サービスの最適化／「包括的教育バウチャー制度」の導入／学びの多様化学校", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "渡辺貞雄", "kind": "一般質問", "topic": "厚木の防災力強化／厚木の消防力強化（厚木消防署本署建て替え）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "小島まさひろ", "kind": "一般質問", "topic": "教育バウチャー／金融教育（契約トラブル、詐欺対策アプリ）／農業施策（スモールビジネス型農業）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "寺岡まゆみ", "kind": "一般質問", "topic": "福祉施設事業（有償ボランティア「スケッター」）／高齢者等外出支援（かなちゃんパス、タクシー利用券、地域コミュニティ交通）／通知・広報（広報あつぎ月1回発行）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "高橋伸也", "kind": "一般質問", "topic": "厚木市自主防災隊の防災訓練／地域コミュニティ交通／介護保険制度（地域密着型サービス）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "山口保子", "kind": "一般質問", "topic": "公的年金制度の現状／高齢者支援の現状", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "遠藤浩一", "kind": "一般質問", "topic": "若者支援／改正道路交通法施行令（生活道路の法定速度引下げ）／生成AI（情報モラル・依存）／災害対応（災害関連死）／交通空白／声の権利（生成AIによるパブリシティ権侵害）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "髙田浩", "kind": "一般質問", "topic": "市役所跡地のアリーナ建設計画（費用対効果）／財政（運営）／コミュニティ交通／介護（新たな視点のアンケート調査）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "白川美作江", "kind": "一般質問", "topic": "疾病予防（非結核性抗酸菌症、RSウイルスワクチン、インフルエンザ・新型コロナ、呼吸器感染症予防週間）／障害福祉政策（地域生活支援拠点、相談支援）／空き家となるおそれがある土地・建物", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "津森えりか", "kind": "一般質問", "topic": "市民との協働による脱炭素の取組／発達面で配慮を必要とする幼児への支援体制", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "髙橋知己", "kind": "一般質問", "topic": "災害への備え（豪雨災害、感震ブレーカー）／子育てと就労の両立（DX、放課後児童クラブ、0〜2歳児保育料、小学校開門前の居場所）／道路のメンテナンス（除草・清掃・しゅんせつ・路面打ち換え）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "いわさきかずや", "kind": "一般質問", "topic": "駐輪場・駐車場の整備（本厚木駅周辺）／シティプロモーション（御当地ナンバー「厚木」）／市で行われる審議会・委員会等／家庭系ごみの減量／イベント等における議員来賓等／外国人児童・生徒（礼拝、統一ルール）／行事等における議員来賓等（教育行政）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "石井芳隆", "kind": "一般質問", "topic": "農地（農業継続対策）／地域団体の活動拠点の支援（単位自治会）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "名切文梨", "kind": "一般質問", "topic": "災害対策（本市の備え）／平和教育（平和記念（祈念）式典参列）／厚木市立病院（患者・家族のための医療・看護、委託業務運営）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "髙田昌慶", "kind": "一般質問", "topic": "子どもが安心して成長できる環境整備（学校外教育機会の格差、子ども関係窓口集約化、猛暑下の弁当管理、見守り端末）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}, {"member": "奈良直史", "kind": "一般質問", "topic": "あつぎフィルム・コミッション／道路（上今泉岡津古久線、厚木環状2号線、厚木秦野道路、道路冠水、はみ出た樹木）／退職自衛官の雇用／犯罪の低年齢化", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"}], "sourceUrls": ["https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"], "notes": "一般質問の答弁要旨はあつぎ市議会だよりに掲載されていますが、個別の転記は未実施のため、ここでは通告項目のみ掲載しています。"}, {"id": "2026-12-meeting6", "name": "令和8年第6回会議（12月定例会議）", "type": "定例会議", "startDate": "2026-11-30", "endDate": "2026-12-22", "status": "ongoing", "overview": "11月30日から12月22日まで開催中。未来へつなぐ健康づくり条例案、給与・報酬関係条例改正、動産取得14件、補正予算7件など39件が上程され、議決は最終日12月22日の予定です。一般質問21人（12月4・7・8日）。", "bills": [{"id": "2026-12-meeting6-1", "number": "報告第23号", "title": "専決処分の報告について（厚木市情報公開条例及び厚木市個人情報保護条例の一部を改正する条例）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-2", "number": "報告第24号", "title": "専決処分の報告について（厚木市下水道条例の一部を改正する条例）", "result": "報告", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-3", "number": "議案第78号", "title": "厚木市未来へつなぐ健康づくり条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-4", "number": "議案第79号", "title": "厚木市心身障害者医療費の助成に関する条例等の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-5", "number": "議案第80号", "title": "厚木市職員の給与に関する条例及び厚木市一般職の任期付職員の採用等に関する条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-6", "number": "議案第81号", "title": "厚木市常勤特別職職員の給与及び旅費に関する条例及び厚木市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-7", "number": "議案第82号", "title": "厚木市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-8", "number": "議案第83号", "title": "厚木市職員の特殊勤務手当に関する条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-9", "number": "議案第84号", "title": "厚木市国民健康保険条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-10", "number": "議案第85号", "title": "厚木市下水道条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-11", "number": "議案第86号", "title": "厚木市火災予防条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-12", "number": "議案第87号", "title": "厚木市立病院の診療費等に関する条例の一部を改正する条例について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-13", "number": "議案第88号", "title": "工事請負契約の締結について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-14", "number": "議案第89号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-15", "number": "議案第90号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-16", "number": "議案第91号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-17", "number": "議案第92号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-18", "number": "議案第93号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-19", "number": "議案第94号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-20", "number": "議案第95号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-21", "number": "議案第96号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-22", "number": "議案第97号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-23", "number": "議案第98号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-24", "number": "議案第99号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-25", "number": "議案第100号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-26", "number": "議案第101号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-27", "number": "議案第102号", "title": "動産の取得について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-28", "number": "議案第103号", "title": "厚木市立いこいの家指定管理者の指定について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-29", "number": "議案第104号", "title": "厚木市立社会教育集会所指定管理者の指定について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-30", "number": "議案第105号", "title": "厚木市営体育施設指定管理者の指定について", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-31", "number": "議案第106号", "title": "令和8年度厚木市一般会計補正予算（第3号）", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-32", "number": "議案第107号", "title": "令和8年度厚木市後期高齢者医療事業特別会計補正予算（第1号）", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-33", "number": "議案第108号", "title": "令和8年度厚木市国民健康保険事業特別会計補正予算（第2号）", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-34", "number": "議案第109号", "title": "令和8年度厚木市介護保険事業特別会計補正予算（第2号）", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-35", "number": "議案第110号", "title": "令和8年度厚木市学校給食事業特別会計補正予算（第1号）", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-36", "number": "議案第111号", "title": "令和8年度厚木市病院事業会計補正予算（第2号）", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-37", "number": "議案第112号", "title": "令和8年度厚木市公共下水道事業会計補正予算（第2号）", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-38", "number": "陳情第12号", "title": "国に私学助成の拡充を求める意見書の提出を求める陳情", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}, {"id": "2026-12-meeting6-39", "number": "陳情第13号", "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情", "result": "審議中（未議決）", "detailStatus": "pending", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"}], "questions": [{"member": "神子雅人", "kind": "一般質問", "topic": "新たな交流拠点としての多目的アリーナ整備／人口減少社会における官民の人材確保", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "川口仁", "kind": "一般質問", "topic": "物価高騰／災害時の避難支援（要配慮者）／公園・緑地の管理（北部地区公園、宮の里たぬきの森緑地）／熱中症対策（冷水器設置）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "髙村真和", "kind": "一般質問", "topic": "本厚木駅北口周辺のまちづくり／自然災害（防災・減災）／交通安全対策（自転車交通反則通告制度、高齢者）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "小島まさひろ", "kind": "一般質問", "topic": "災害対策（災害死ゼロ、災害関連死）／人口減少／健康管理（運動プログラム）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "栗山香代子", "kind": "一般質問", "topic": "国民健康保険（来年度保険料見込み）／本庁舎敷地跡地の多目的アリーナ／市職員（採用、会計年度任用職員）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "田口孝男", "kind": "一般質問", "topic": "セーフシティあつぎ／第2次厚木市交通安全推進計画／交通安全指導員", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "遠藤浩一", "kind": "一般質問", "topic": "防災・減災対策（防災大臣の緊急要請）／固定資産税課税方法（市街化調整区域内の農業用施設用地）／移住・定住促進（住宅取得支援、空き家マッチング）／多文化共生社会の構築／改正公職選挙法", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "高橋伸也", "kind": "一般質問", "topic": "宮の里地区の自然環境／子育て施策（保育料無償化拡充）／インフルエンザ対策／現市庁舎敷地跡地の活用（アリーナ、民間連携）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "髙田昌慶", "kind": "一般質問", "topic": "複合施設あつめき周辺の整備（バスセンター、議員駐車区画）／高齢者福祉サービスの見直し／子ども・子育て支援（家賃支援、遊び場、こども性暴力防止法）／公民館区と小学校区の一致", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "堀江克己", "kind": "一般質問", "topic": "企業誘致／土地区画整理事業／複合施設あつめき整備事業／多目的アリーナ整備基本計画／本厚木駅周辺歩いて楽しいまちづくり推進計画", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "寺岡まゆみ", "kind": "一般質問", "topic": "資源循環推進（戸別収集、食品廃棄物資源化、紙おむつ、環境センター跡地）／市内フードバンク等", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "望月真実", "kind": "一般質問", "topic": "市民を守る施策（ハラスメント防止条例）／職員の配置及び確保（メルカリ出品、重機運転要員）／複合施設あつめきの開館に向けたスペース活用／経済的な学びの支援（包括的教育バウチャー、不登校児童・生徒の給食費相当額）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "髙橋知己", "kind": "一般質問", "topic": "災害時の衛生環境の確保（市が管理するトイレ）／駅周辺の交通環境の改善（企業等・一般送迎車両）／部活動の地域展開", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "井上武", "kind": "一般質問", "topic": "外郭団体／道路行政（元町交差点、岡田団地周辺道路）／子育て支援（保育所、放課後児童クラブ）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "松田則康", "kind": "一般質問", "topic": "教育行政・本市の状況（小中一貫教育、全国学力・学習状況調査、いじめ・不登校、学校給食の地産地消）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "渡辺貞雄", "kind": "一般質問", "topic": "山口市長2期目への挑戦／獣害対策（熊の出没）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "髙田浩", "kind": "一般質問", "topic": "市役所跡地のアリーナ建設計画（経営）／厚木市の財政（財政見える化ダッシュボード、今後の財政）／災害対策／教育委員会の教職員（在籍期間）／私のこれまでの質問・提案（進捗）／市職員らと私が行った視察（成果）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "津森えりか", "kind": "一般質問", "topic": "こども性暴力防止法への対応／外部人材の登用・協働／市内事業者の事業承継", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "奈良直史", "kind": "一般質問", "topic": "インフラ整備（維持管理予算、令和9年度予算編成方針）／入札契約制度の改善／道路（市東側・市外の渋滞）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "いわさきかずや", "kind": "一般質問", "topic": "加入率減少が続く自治会／AIの活用／本市事業推進の加速（人事評価含む）／家庭系ごみの減量化／契約書の確認／教材（選定方法、チェック機能）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}, {"member": "名切文梨", "kind": "一般質問", "topic": "防災（水害、避難所のプライベート間仕切り）／学校給食の食材費高騰／発達に特性のある児童・生徒への理解促進／厚木市立病院・信頼される健全な運営（偽装請負、不正請求返金、懇親会会費）", "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"}], "sourceUrls": ["https://www.city.atsugi.kanagawa.jp/shigikai/4/10/55529.html", "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"], "notes": "会期中のため、議案の議決結果と議員別賛否は未公表です。一般質問は通告項目のみ掲載しています。最終日は12月22日の予定です。"}, {"id": "2027-02-meeting-planned", "name": "令和9年2月定例会議（予定）", "type": "定例会議", "status": "upcoming", "overview": "通年会期制のため、令和9年の会期は1月1日から始まります。2月定例会議は開催予定としてのみ触れ、資料は入れていません。", "bills": [], "questions": []}], "members": [{"name": "津森えりか", "faction": "無会派", "note": "議席1番"}, {"name": "いわさきかずや", "faction": "あつぎ一新", "note": "議席2番"}, {"name": "小島まさひろ", "faction": "あつぎ一新", "note": "議席3番"}, {"name": "堀江克己", "faction": "ネクストあつぎ", "note": "議席4番"}, {"name": "望月真実", "faction": "新政あつぎ", "note": "議席5番"}, {"name": "髙村真和", "faction": "新政あつぎ", "note": "議席6番"}, {"name": "髙橋知己", "faction": "新政あつぎ", "note": "議席7番"}, {"name": "髙田昌慶", "faction": "あつぎの会", "note": "議席8番"}, {"name": "高橋伸也", "faction": "あつぎの会", "note": "議席9番"}, {"name": "栗山香代子", "faction": "無会派", "note": "議席10番"}, {"name": "山口保子", "faction": "ネクストあつぎ", "note": "議席11番"}, {"name": "奈良直史", "faction": "ネクストあつぎ", "note": "議席12番"}, {"name": "田口孝男", "faction": "ネクストあつぎ", "note": "議席13番"}, {"name": "白川美作江", "faction": "公明党", "note": "議席14番"}, {"name": "遠藤浩一", "faction": "公明党", "note": "議席15番"}, {"name": "山崎由枝", "faction": "公明党", "note": "議席16番", "role": "副議長"}, {"name": "松本樹影", "faction": "あつぎみらい", "note": "議席17番"}, {"name": "名切文梨", "faction": "あつぎの会", "note": "議席18番"}, {"name": "髙田浩", "faction": "無会派", "note": "議席19番"}, {"name": "髙橋豊", "faction": "ネクストあつぎ", "note": "議席20番"}, {"name": "瀧口慎太郎", "faction": "ネクストあつぎ", "note": "議席21番", "role": "議長"}, {"name": "神子雅人", "faction": "ネクストあつぎ", "note": "議席22番"}, {"name": "寺岡まゆみ", "faction": "公明党", "note": "議席23番"}, {"name": "川口仁", "faction": "公明党", "note": "議席24番"}, {"name": "渡辺貞雄", "faction": "あつぎみらい", "note": "議席25番"}, {"name": "松田則康", "faction": "あつぎみらい", "note": "議席26番"}, {"name": "井上武", "faction": "きずな", "note": "議席27番"}, {"name": "石井芳隆", "faction": "きずな", "note": "議席28番"}], "memberNote": "定数28人・現員28人（任期は令和5年8月1日〜令和9年7月31日）。議長は瀧口慎太郎議員、副議長は山崎由枝議員です（副議長は8月6日の第4回会議で望月真実議員から交代）。", "sources": [{"label": "厚木市議会 公式サイト", "url": "https://www.city.atsugi.kanagawa.jp/shigikai/"}, {"label": "議決結果一覧（公式）", "url": "https://www.city.atsugi.kanagawa.jp/shigikai/3/index.html"}, {"label": "会議の日程一覧（公式）", "url": "https://www.city.atsugi.kanagawa.jp/shigikai/4/index.html"}, {"label": "議員名簿（公式）", "url": "https://www.city.atsugi.kanagawa.jp/soshiki/gikaisomuka/6/8898.html"}, {"label": "あつぎ市議会だより 令和8年度一覧（公式）", "url": "https://www.city.atsugi.kanagawa.jp/shigikai/1/1/51848.html"}, {"label": "市議会の運営・通年会期制（公式）", "url": "https://www.city.atsugi.kanagawa.jp/shigikai/12/2/15719.html"}]}
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "厚木市議会は通年会期制（会期は1月1日〜12月31日）で、定例会議は原則2月・6月・9月・12月の年4回開かれます。令和8年は第1回会議（1月21日）から第6回会議（12月定例会議、11月30日〜12月22日・開催中）まで6回の会議があり、令和9年2月定例会議は開催予定としてのみ触れています。\n2月定例会議では一般会計1,261億円（+15.6%）・総額1,993億8,153万1千円で過去最大の当初予算を賛成25・反対1で可決。9月定例会議では令和7年度決算を認定し、セーフシティあつぎ推進条例を制定しました。12月定例会議では未来へつなぐ健康づくり条例案などが審議中です。上程は議案・陳情・報告など計154件で、否決は確認できていません。\n一般質問は定例会議4回で延べ80人。代表質疑は公式通告で別区分が確認できないため、全て一般質問として扱っています。議員ごとの賛否は公式公表（議員別表決結果）があるため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。",
+  "sessions": [
+    {
+      "id": "2026-01-meeting1",
+      "name": "令和8年第1回会議",
+      "type": "会議",
+      "startDate": "2026-01-21",
+      "endDate": "2026-01-21",
+      "status": "held",
+      "overview": "1月21日の1日会議。工事請負契約と令和7年度一般会計補正予算（第7号）の2件を審議し、補正予算は賛成24・反対3で可決されました。",
+      "bills": [
+        {
+          "id": "2026-01-meeting1-1",
+          "number": "議案第1号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/50652.html",
+          "detail": "令和8年1月21日の第1回会議に提出された、斎場火葬炉増設事業に係る工事請負契約の締結議案です。契約の相手方は富士建設工業株式会社、契約金額は2億4,981万7,000円で、市長から提案説明がありました。あつぎ市議会だより第276号も、斎場火葬炉増設事業の工事請負契約を可決した議案として伝えています。\n本会議の会議録では、本件についての質疑・討論の記録は確認できませんでした。採決は起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。賛否の人数そのものは会議録・議会だよりでは公表されていません。"
+        },
+        {
+          "id": "2026-01-meeting1-2",
+          "number": "議案第2号",
+          "title": "令和7年度厚木市一般会計補正予算（第7号）",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/50652.html",
+          "vote": "賛成24・反対3",
+          "summary": "令和7年度一般会計補正予算（第7号）。",
+          "discussion": "議員別表決結果が公式公表されており、賛成24・反対3で可決されました。",
+          "detail": "令和8年1月21日の第1回会議に提出された令和7年度一般会計補正予算（第7号）で、歳入歳出をそれぞれ8億7,318万円増額し、補正後の総額を1,157億1,621万7,000円とするものです。提案説明とあつぎ市議会だより第276号では、「あつぎ暮らし応援クーポン」などの生活応援策が主な内容として示されています。個別項目の金額内訳は、会議録本文と議会だよりだけでは確認できませんでした。\n本会議では質疑と反対討論があり、採決は起立多数で可決されました。議会だよりの審議結果表では「一新」と「無会派C」が反対、他の会派は賛成とされています。賛否の人数そのものは会議録・議会だよりでは公表されていません。"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/50652.html"
+      ]
+    },
+    {
+      "id": "2026-02-meeting2",
+      "name": "令和8年第2回会議（2月定例会議）",
+      "type": "定例会議",
+      "startDate": "2026-02-18",
+      "endDate": "2026-03-17",
+      "status": "held",
+      "overview": "令和8年度当初予算（一般会計1,261億円・+15.6%、総額1,993億8,153万1千円で過去最大）を中心に43件を審議。一般会計予算は賛成25・反対1で可決。一般質問17人。",
+      "bills": [
+        {
+          "id": "2026-02-meeting2-1",
+          "number": "報告第1号",
+          "title": "専決処分の報告について（令和7年度厚木市一般会計補正予算（第8号））",
+          "result": "報告",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html",
+          "detail": "令和8年2月18日に始まった第2回会議（2月定例会議）の初日に報告された、市長が専決処分した令和7年度一般会計補正予算（第8号）についての報告です。本会議では市長から専決処分の経緯が説明されました。補正の総額や主な増減項目の金額は、会議録本文では議案書参照の形式となっており、会議録とあつぎ市議会だより第276号だけでは確認できませんでした。\n報告第1号から第6号までは一括して質疑が行われ、外壁・アスベストへの対応や複合施設関係の契約変更の減額要素などが問われ、執行部が答弁しました。本件は議決を要する議案ではなく、報告として扱われました。"
+        },
+        {
+          "id": "2026-02-meeting2-2",
+          "number": "報告第2号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html",
+          "detail": "第2回会議（2月定例会議）の初日、令和8年2月18日に報告された、既存の工事請負契約の変更を市長が専決処分したことについての報告です。報告第2号から第5号までの工事請負契約の変更は市長から一括して説明されました。各号ごとの工事名、相手方、変更前後の契約金額や増減額は、会議録本文では議案書参照の形式となっており、会議録とあつぎ市議会だより第276号だけでは個別に確認できませんでした。\n報告第1号から第6号までの一括質疑では、外壁改修やアスベスト対応に伴う契約変更などが取り上げられ、執行部が答弁しました。本件は議決を要する議案ではなく、報告として扱われました。"
+        },
+        {
+          "id": "2026-02-meeting2-3",
+          "number": "報告第3号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html",
+          "detail": "第2回会議（2月定例会議）の初日、令和8年2月18日に報告された、既存の工事請負契約の変更を市長が専決処分したことについての報告です。報告第2号から第5号までの工事請負契約の変更は市長から一括して説明されました。各号ごとの工事名、相手方、変更前後の契約金額や増減額は、会議録本文では議案書参照の形式となっており、会議録とあつぎ市議会だより第276号だけでは個別に確認できませんでした。\n報告第1号から第6号までの一括質疑では、外壁改修やアスベスト対応に伴う契約変更などが取り上げられ、執行部が答弁しました。本件は議決を要する議案ではなく、報告として扱われました。"
+        },
+        {
+          "id": "2026-02-meeting2-4",
+          "number": "報告第4号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html",
+          "detail": "第2回会議（2月定例会議）の初日、令和8年2月18日に報告された、既存の工事請負契約の変更を市長が専決処分したことについての報告です。報告第2号から第5号までの工事請負契約の変更は市長から一括して説明されました。各号ごとの工事名、相手方、変更前後の契約金額や増減額は、会議録本文では議案書参照の形式となっており、会議録とあつぎ市議会だより第276号だけでは個別に確認できませんでした。\n報告第1号から第6号までの一括質疑では、外壁改修やアスベスト対応に伴う契約変更などが取り上げられ、執行部が答弁しました。本件は議決を要する議案ではなく、報告として扱われました。"
+        },
+        {
+          "id": "2026-02-meeting2-5",
+          "number": "報告第5号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html",
+          "detail": "第2回会議（2月定例会議）の初日、令和8年2月18日に報告された、既存の工事請負契約の変更を市長が専決処分したことについての報告です。報告第2号から第5号までの工事請負契約の変更は市長から一括して説明されました。各号ごとの工事名、相手方、変更前後の契約金額や増減額は、会議録本文では議案書参照の形式となっており、会議録とあつぎ市議会だより第276号だけでは個別に確認できませんでした。\n報告第1号から第6号までの一括質疑では、外壁改修やアスベスト対応に伴う契約変更などが取り上げられ、執行部が答弁しました。本件は議決を要する議案ではなく、報告として扱われました。"
+        },
+        {
+          "id": "2026-02-meeting2-6",
+          "number": "報告第6号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/50989.html",
+          "detail": "第2回会議（2月定例会議）の初日、令和8年2月18日に報告された、複合施設整備に係る工事請負契約の変更を市長が専決処分したことについての報告です。報告第1号から第6号までの一括質疑ではこの契約変更が取り上げられ、合理化などによる減額要素が4億9,946万6,000円ある一方で増額要素もあり、差し引きでは9,000万円強の増額になると執行部が答弁しました。正確な変更後の契約金額や相手方の正式名称は、会議録本文とあつぎ市議会だより第276号だけでは確認できませんでした。\n本件は議決を要する議案ではなく、報告として扱われました。"
+        },
+        {
+          "id": "2026-02-meeting2-7",
+          "number": "議案第3号",
+          "title": "動産の取得について",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された、（仮称）未来・図書館複合施設の開館に向けた什器・備品などの動産の取得議案です。3月6日の環境教育常任委員会での説明によると、取得金額は5億7万2,100円、相手方は「みらいの居場所パートナーズ」（代表は株式会社有隣堂厚木営業所）で、仮契約は1月28日に結ばれ、選定は3者による審査を経たとされています。\n委員会では選定の経過や金額、閲覧席数などの運営面について質疑がありました。3月17日の本会議では賛成討論が行われ、委員会は賛成全員、本会議は起立全員で可決されました。あつぎ市議会だより第276号の審議結果表でも全会派が賛成とされています。賛否の人数そのものは会議録・議会だよりでは公表されていません。"
+        },
+        {
+          "id": "2026-02-meeting2-8",
+          "number": "議案第4号",
+          "title": "市道路線の廃止及び認定について",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された、開発行為などに伴う市道路線の廃止と認定を一括して行う議案です。3月9日の都市経済常任委員会では路線の位置や経緯が説明されましたが、個別の路線番号や起終点の全ては、会議録本文とあつぎ市議会だより第276号だけでは確認できませんでした。議会だよりは、市道の認定・廃止に関する議案が5件あったと伝えています。\n本会議初日には市道路線に関する議案第4号から第8号までについて質疑があり、代替路や通行確保の考え方が答弁されました。委員会では第4号から第8号まで一括で賛成全員、本会議では起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-9",
+          "number": "議案第5号",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された、新たな市道路線を認定する議案です。3月9日の都市経済常任委員会で説明がありましたが、路線番号や場所の詳細は、会議録本文とあつぎ市議会だより第276号だけでは確認できませんでした。議会だよりは、市道の認定・廃止に関する議案が5件あったと伝えています。\n本会議初日には市道路線に関する議案第4号から第8号までについて質疑があり、代替路や通行確保の考え方が答弁されました。委員会では第4号から第8号まで一括で賛成全員、本会議では起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-10",
+          "number": "議案第6号",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された、市道路線を廃止する議案です。議案第6号から第8号まではいずれも市道路線の廃止で、3月9日の都市経済常任委員会の質疑ではF-411、F-412などの路線番号が言及されましたが、各号と路線番号の対応や廃止理由の詳細は、会議録本文とあつぎ市議会だより第276号だけでは完全には確認できませんでした。\n本会議初日には市道路線に関する議案第4号から第8号までについて質疑があり、代替路や通行確保の考え方が答弁されました。委員会では一括で賛成全員、本会議では起立全員で可決され、議会だよりの審議結果表でも「議案第6〜8号」の行で全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-11",
+          "number": "議案第7号",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された、市道路線を廃止する議案です。議案第6号から第8号まではいずれも市道路線の廃止で、3月9日の都市経済常任委員会の質疑ではF-411、F-412などの路線番号が言及されましたが、各号と路線番号の対応や廃止理由の詳細は、会議録本文とあつぎ市議会だより第276号だけでは完全には確認できませんでした。\n本会議初日には市道路線に関する議案第4号から第8号までについて質疑があり、代替路や通行確保の考え方が答弁されました。委員会では一括で賛成全員、本会議では起立全員で可決され、議会だよりの審議結果表でも「議案第6〜8号」の行で全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-12",
+          "number": "議案第8号",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された、市道路線を廃止する議案です。議案第6号から第8号まではいずれも市道路線の廃止で、3月9日の都市経済常任委員会の質疑ではF-411、F-412などの路線番号が言及されましたが、各号と路線番号の対応や廃止理由の詳細は、会議録本文とあつぎ市議会だより第276号だけでは完全には確認できませんでした。\n本会議初日には市道路線に関する議案第4号から第8号までについて質疑があり、代替路や通行確保の考え方が答弁されました。委員会では一括で賛成全員、本会議では起立全員で可決され、議会だよりの審議結果表でも「議案第6〜8号」の行で全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-13",
+          "number": "議案第9号",
+          "title": "令和7年度厚木市一般会計補正予算（第9号）",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された令和7年度一般会計補正予算（第9号）で、歳入歳出をそれぞれ28億9,098万4,000円増額し、補正後の総額を1,187億417万5,000円とするものです。市長の提案説明では、歳入で法人市民税の増額などが、歳出で各種事業費の増減が示されました。個別項目の金額は、会議録本文とあつぎ市議会だより第276号だけでは一部を除いて確認できませんでした。\n本会議初日には法人市民税の増額理由などについて質疑があり、財務担当が答弁しました。予算決算常任委員会の分科会でも所管ごとに質疑が行われました。委員会は賛成全員、本会議は起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-14",
+          "number": "議案第10号",
+          "title": "令和7年度厚木市公共用地取得事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された令和7年度公共用地取得事業特別会計補正予算（第1号）で、2,950万6,000円を減額し、補正後の総額を5億2,391万3,000円とするものです。用地取得事業の実績などに伴う減額と説明されました。内訳の金額は、会議録本文とあつぎ市議会だより第276号だけでは確認できませんでした。\n予算決算常任委員会都市経済分科会で審議され、本会議での単独の質疑は確認できませんでした。委員会は賛成全員、本会議は起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-15",
+          "number": "議案第11号",
+          "title": "令和7年度厚木市後期高齢者医療事業特別会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された令和7年度後期高齢者医療事業特別会計補正予算（第2号）で、1億4,528万6,000円を増額し、補正後の総額を46億3,589万7,000円とするものです。主な増減項目の金額内訳は、会議録本文とあつぎ市議会だより第276号だけでは確認できませんでした。\n3月5日の予算決算常任委員会市民福祉分科会で審議され、質疑はなかったと記録されています。委員会は賛成全員、本会議は起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-16",
+          "number": "議案第12号",
+          "title": "令和7年度厚木市国民健康保険事業特別会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された令和7年度国民健康保険事業特別会計補正予算（第2号）で、4億4,583万8,000円を増額するものです。補正後の総額や内訳は、会議録本文の提案説明とあつぎ市議会だより第276号だけでは確認できませんでした。\n予算決算常任委員会市民福祉分科会で審議された後、3月17日の本会議では国民健康保険料の負担などへの懸念を理由とする反対討論がありました。委員会は賛成多数、本会議は起立多数で可決され、議会だよりの審議結果表では「無会派B」が反対、他の会派は賛成とされています。賛否の人数そのものは会議録・議会だよりでは公表されていません。"
+        },
+        {
+          "id": "2026-02-meeting2-17",
+          "number": "議案第13号",
+          "title": "令和7年度厚木市介護保険事業特別会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された令和7年度介護保険事業特別会計補正予算（第2号）です。補正の総額、補正後の総額、主な増減項目の金額は、会議録本文では議案書・説明書参照の形式となっており、会議録とあつぎ市議会だより第276号だけでは確認できませんでした。\n3月5日の予算決算常任委員会市民福祉分科会で審議され、質疑はなかったと記録されています。委員会は賛成全員、本会議は起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-18",
+          "number": "議案第14号",
+          "title": "令和7年度厚木市病院事業会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "detail": "第2回会議（2月定例会議）に提出された令和7年度病院事業会計補正予算（第3号）です。3月5日の予算決算常任委員会市民福祉分科会での説明では、収益的収支と資本的収支の補正として医業収益・費用や建設改良費などの増減が示されましたが、補正総額に当たる単一の数値は、会議録本文とあつぎ市議会だより第276号だけでは確認できませんでした。\n分科会では質疑はなかったと記録されており、本会議での本議案単独の質疑も確認できませんでした。委員会は賛成全員、本会議は起立全員で可決され、議会だよりの審議結果表でも全会派が賛成とされています。"
+        },
+        {
+          "id": "2026-02-meeting2-19",
+          "number": "議案第15号",
+          "title": "令和7年度厚木市公共下水道事業会計補正予算（第4号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-20",
+          "number": "議案第16号",
+          "title": "厚木市行政手続条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-21",
+          "number": "議案第17号",
+          "title": "厚木市公告式条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-22",
+          "number": "議案第18号",
+          "title": "厚木市職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-23",
+          "number": "議案第19号",
+          "title": "厚木市職員の給与に関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-24",
+          "number": "議案第20号",
+          "title": "厚木市市税条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-25",
+          "number": "議案第21号",
+          "title": "厚木市子ども育成条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-26",
+          "number": "議案第22号",
+          "title": "厚木市国民健康保険条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "vote": "賛成25・反対1"
+        },
+        {
+          "id": "2026-02-meeting2-27",
+          "number": "議案第23号",
+          "title": "厚木市介護保険条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "vote": "賛成25・反対1"
+        },
+        {
+          "id": "2026-02-meeting2-28",
+          "number": "議案第24号",
+          "title": "厚木市営体育施設条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "vote": "賛成25・反対1"
+        },
+        {
+          "id": "2026-02-meeting2-29",
+          "number": "議案第25号",
+          "title": "厚木市建築物における駐車施設の附置に関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-30",
+          "number": "議案第26号",
+          "title": "厚木市立病院の診療費等に関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "vote": "賛成22・反対4"
+        },
+        {
+          "id": "2026-02-meeting2-31",
+          "number": "議案第27号",
+          "title": "令和8年度厚木市一般会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+          "vote": "賛成25・反対1（欠席1）",
+          "summary": "令和8年度一般会計当初予算1,261億円（前年度比+170億円、+15.6%）。特別・公営企業会計を含む総額は1,993億8,153万1千円（+11.4%）で過去最大。第11次総合計画の初年度に当たります。",
+          "discussion": "議員別表決結果では賛成25・反対1（欠席1）で可決され、全会一致ではありませんでした。反対討論の理由は会議録で未確認のため、ここでは推測で書いていません。"
+        },
+        {
+          "id": "2026-02-meeting2-32",
+          "number": "議案第28号",
+          "title": "令和8年度厚木市公共用地取得事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-33",
+          "number": "議案第29号",
+          "title": "令和8年度厚木市後期高齢者医療事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-34",
+          "number": "議案第30号",
+          "title": "令和8年度厚木市国民健康保険事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-35",
+          "number": "議案第31号",
+          "title": "令和8年度厚木市介護保険事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-36",
+          "number": "議案第32号",
+          "title": "令和8年度厚木市学校給食事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-37",
+          "number": "議案第33号",
+          "title": "令和8年度厚木市病院事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-38",
+          "number": "議案第34号",
+          "title": "令和8年度厚木市公共下水道事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-39",
+          "number": "議案第35号",
+          "title": "公平委員会委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-40",
+          "number": "議案第36号",
+          "title": "令和7年度厚木市一般会計補正予算（第10号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-41",
+          "number": "陳情第1号",
+          "title": "高齢者の支援のための相談窓口の設置を求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-42",
+          "number": "陳情第2号",
+          "title": "広報あつぎへ高齢者施設の記事を載せることを求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        },
+        {
+          "id": "2026-02-meeting2-43",
+          "number": "議員提出議案第1号",
+          "title": "公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "田口孝男",
+          "kind": "一般質問",
+          "topic": "セーフコミュニティからセーフシティへの考え／自転車の交通安全（青切符制度）／中学校部活動の地域展開",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "髙村真和",
+          "kind": "一般質問",
+          "topic": "第11次厚木市総合計画（共創のまち）／バス停の上屋とベンチの設置／スマ報",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "栗山香代子",
+          "kind": "一般質問",
+          "topic": "世帯状況変化への対応（公営の永代供養墓）／組織体制／生活保護（最高裁判決）／学校給食施設の整備方針（南部学校給食センター）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "髙田浩",
+          "kind": "一般質問",
+          "topic": "厚木市定員管理方針／文化行政／学校教育／厚木市の民主主義／行政運営（過去数年の実績）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "白川美作江",
+          "kind": "一般質問",
+          "topic": "予防医療（HPV・新型コロナ・肺炎球菌ワクチン）／高次脳機能障害者支援／厚木市立病院・緩和ケア（緩和ケア病棟）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "渡辺貞雄",
+          "kind": "一般質問",
+          "topic": "タウンミーティング／自治会（消滅地区・負担軽減）／住民が高齢化した大型団地・マンション／厚木市都市農業支援センター（後継者不足）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "山口保子",
+          "kind": "一般質問",
+          "topic": "道路の維持管理や整備／公園の維持管理や整備／学校給食センターの維持管理や整備",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "奈良直史",
+          "kind": "一般質問",
+          "topic": "自治会の持続可能性（負担軽減・充て職）／選挙管理（第51回衆議院議員総選挙の総括）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "遠藤浩一",
+          "kind": "一般質問",
+          "topic": "災害対策（東日本大震災から15年）／市政運営（市制施行70周年から100周年に向け）／交通対策（中心市街地）／交通安全（道路交通法改正・交通反則通告制度の周知）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "高橋伸也",
+          "kind": "一般質問",
+          "topic": "インフルエンザ／厚木市立病院・市民からの信頼を得るための取組",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "寺岡まゆみ",
+          "kind": "一般質問",
+          "topic": "市内ののり面改修工事／公園緑地（あつぎこどもの森公園・つつじの丘公園・北部地区公園）／市営住宅",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "山崎由枝",
+          "kind": "一般質問",
+          "topic": "コミュニティ交通／誰にでも優しい市の取組（読み書きが困難な人）／発達性読み書き障害（ディスレクシア）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "髙橋知己",
+          "kind": "一般質問",
+          "topic": "子育て環境（第11次総合計画、子育てと就労の両立）／都市インフラ整備（交通渋滞緩和、下水道耐震化、産業用地と道路整備）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "津森英里花",
+          "kind": "一般質問",
+          "topic": "市民の声を届ける仕組み／教職員の働き方改革に関するアンケート",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "いわさきかずや",
+          "kind": "一般質問",
+          "topic": "自治体スーパーアプリ／本厚木駅周辺の中心市街地の環境浄化対策（客引き）／家庭系ごみの減量化／第51回衆議院議員総選挙（選挙事務・投票率）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "名切文梨",
+          "kind": "一般質問",
+          "topic": "図書館運営（読書通帳）／重大事態発生（教育行政）／厚木市立病院・患者や家族に寄り添う医療、看護",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        },
+        {
+          "member": "井上武",
+          "kind": "一般質問",
+          "topic": "複合施設あつめき／災害対策（公民館・地区市民センター、避難生活の質）／市の禁煙対策",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/51317.html",
+        "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/50991.html"
+      ],
+      "notes": "一般質問の答弁要旨はあつぎ市議会だよりに掲載されていますが、個別の転記は未実施のため、ここでは通告項目のみ掲載しています。"
+    },
+    {
+      "id": "2026-06-meeting3",
+      "name": "令和8年第3回会議（6月定例会議）",
+      "type": "定例会議",
+      "startDate": "2026-06-01",
+      "endDate": "2026-06-23",
+      "status": "held",
+      "overview": "補正予算・条例改正・契約・動産取得など18件を審議。平和教育に関する陳情第3号は、委員会で賛成なしとなり不採択。一般質問20人。",
+      "bills": [
+        {
+          "id": "2026-06-meeting3-1",
+          "number": "報告第7号",
+          "title": "令和7年度厚木市一般会計継続費繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"
+        },
+        {
+          "id": "2026-06-meeting3-2",
+          "number": "報告第8号",
+          "title": "令和7年度厚木市公共下水道事業会計継続費繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"
+        },
+        {
+          "id": "2026-06-meeting3-3",
+          "number": "報告第9号",
+          "title": "令和7年度厚木市一般会計繰越明許費繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"
+        },
+        {
+          "id": "2026-06-meeting3-4",
+          "number": "報告第10号",
+          "title": "令和7年度厚木市公共下水道事業会計予算繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"
+        },
+        {
+          "id": "2026-06-meeting3-5",
+          "number": "報告第11号",
+          "title": "専決処分の報告について（厚木市市税条例及び厚木市アメリカ合衆国軍隊の構成員等が所有する軽自動車等に対する軽自動車税の種別割の賦課徴収の特例に関する条例の一部を改正する条例）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/52882.html"
+        },
+        {
+          "id": "2026-06-meeting3-6",
+          "number": "議案第37号",
+          "title": "固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-7",
+          "number": "議案第38号",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-8",
+          "number": "議案第39号",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-9",
+          "number": "議案第40号",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-10",
+          "number": "議案第41号",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-11",
+          "number": "議案第42号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html",
+          "discussion": "一般競争入札で応札が1事業者だった理由が問われ、理事者は人員確保の困難や中東情勢による材料確保の懸念を推察として答弁。休館期間は令和8年12月21日〜令和10年3月末で、代替施設が提示されました。賛成全員で可決。"
+        },
+        {
+          "id": "2026-06-meeting3-12",
+          "number": "議案第43号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-13",
+          "number": "議案第44号",
+          "title": "動産の取得について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-14",
+          "number": "議案第45号",
+          "title": "動産の取得について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-15",
+          "number": "議案第46号",
+          "title": "令和8年度厚木市一般会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-16",
+          "number": "議案第47号",
+          "title": "令和8年度厚木市公共下水道事業会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-17",
+          "number": "議案第48号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html"
+        },
+        {
+          "id": "2026-06-meeting3-18",
+          "number": "陳情第3号",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html",
+          "discussion": "教育委員会は過去3年の修学旅行・校外行事届等を確認し懸念ある活動はなかったと答弁。委員からは「問題が確認された際に対応すべき」「平和教育は重要で中立性・安全対策は取られている」「現場が萎縮する」との意見が相次ぎ、委員会は賛成なしで不採択すべきものとし、本会議も不採択となりました。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "井上武",
+          "kind": "一般質問",
+          "topic": "物価高騰対策／高齢者外出支援／厚木地区における自治会館／家庭系ごみの減量化",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "川口仁",
+          "kind": "一般質問",
+          "topic": "中東情勢緊迫化に伴う影響／救急救命処置（救急マーク交付施設）／防災対策（自治会等による井戸設置補助）／健康づくり（妊婦歯科健康診査）／厚木市立病院・口腔ケア",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "小島まさひろ",
+          "kind": "一般質問",
+          "topic": "厚木市立病院・病院事業会計（電子カルテ等維持管理費用）／保護猫活動（TNR）／交通対策（新たなモビリティ、青切符）／幼児教育・保育（保育士不足）／生成AI／教育バウチャー",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "栗山香代子",
+          "kind": "一般質問",
+          "topic": "現本庁舎跡地等の活用（多目的アリーナ整備基本計画）／公共施設等のトイレ／国民健康保険事業（令和8年度保険料、第3期データヘルス計画）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "白川美作江",
+          "kind": "一般質問",
+          "topic": "健康増進（高齢者の健康寿命、ピロリ菌検査）／子育て支援（子育て世帯訪問支援、ヤングケアラー、子育て短期支援）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "田口孝男",
+          "kind": "一般質問",
+          "topic": "厚木市交通安全推進計画／桜の古木化",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "遠藤浩一",
+          "kind": "一般質問",
+          "topic": "新たな防災気象情報／防災庁／避難所運営（要配慮者、女性防災リーダー）／本庁舎敷地跡地等／民生委員・児童委員",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "堀江克己",
+          "kind": "一般質問",
+          "topic": "都市農業の振興／道路行政（厚木秦野道路、厚木環状3号線）／災害対策（初期対応）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "髙田浩",
+          "kind": "一般質問",
+          "topic": "山口市長の「まずはやりたい8つの政策」／私のこれまでの質問／市民への助成金や使用料、手数料",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "渡辺貞雄",
+          "kind": "一般質問",
+          "topic": "中東情勢の悪化による影響／小・中学校の統廃合",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "髙村真和",
+          "kind": "一般質問",
+          "topic": "ニホンザル対策／有機フッ素化合物（PFOS・PFOA）／本厚木駅周辺のバス待ち環境",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "髙橋知己",
+          "kind": "一般質問",
+          "topic": "都市インフラ整備（渋滞緩和、道路整備、産業用地、市民意識調査、企業等送迎車両、本厚木駅・愛甲石田駅の交通結節機能）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "山口保子",
+          "kind": "一般質問",
+          "topic": "消防行政（少年消防クラブ、消防イベント）／路上喫煙の防止",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "寺岡まゆみ",
+          "kind": "一般質問",
+          "topic": "市民相談／資源対策（ペットボトルキャップ・古布等回収変更）／こどもの昼食対応（こども食堂、長期休業期間の食事）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "髙田昌慶",
+          "kind": "一般質問",
+          "topic": "第11次厚木市総合計画アクションプラン／個人情報の取扱い（教育行政）／PTAの適正な運営",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "奈良直史",
+          "kind": "一般質問",
+          "topic": "ピロリ菌検査（中学生）／PTAの持続可能性",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "高橋伸也",
+          "kind": "一般質問",
+          "topic": "子育て支援事業／観光振興（神奈川工科大学建築物、飯山桜まつり・不動尻ミツマタ）／市立小学校におけるフッ化物洗口",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "津森えりか",
+          "kind": "一般質問",
+          "topic": "子どもの意見を生かしたまちづくり",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "いわさきかずや",
+          "kind": "一般質問",
+          "topic": "山口市長が掲げる「子育て・教育で選ばれるまち 厚木」（給食費無償化財源、教育バウチャー）／廃棄物の削減（市役所移転）／地域商業振興（あつぎ暮らし応援事業、自治体スーパーアプリ）／外国人住民に対する方向性／市内で急増する外国人児童・生徒",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        },
+        {
+          "member": "名切文梨",
+          "kind": "一般質問",
+          "topic": "働き方改革・AIの活用／厚木市立病院・適切な医療、看護等",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/52746.html"
+      ],
+      "notes": "一般質問の答弁要旨はあつぎ市議会だよりに掲載されていますが、個別の転記は未実施のため、ここでは通告項目のみ掲載しています。"
+    },
+    {
+      "id": "2026-08-meeting4",
+      "name": "令和8年第4回会議",
+      "type": "会議",
+      "startDate": "2026-08-06",
+      "endDate": "2026-08-06",
+      "status": "held",
+      "overview": "8月6日の1日会議。副議長選挙で山崎由枝議員が選出され（望月真実議員から交代）、特別自治市制度に関する意見書（議員提出議案第2号）が可決されました。5件を審議。",
+      "bills": [
+        {
+          "id": "2026-08-meeting4-1",
+          "number": "報告第12号",
+          "title": "専決処分の報告について（厚木市景観条例の一部を改正する条例）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54086.html"
+        },
+        {
+          "id": "2026-08-meeting4-2",
+          "number": "報告第13号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54086.html"
+        },
+        {
+          "id": "2026-08-meeting4-3",
+          "number": "報告第14号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54086.html"
+        },
+        {
+          "id": "2026-08-meeting4-4",
+          "number": "議案第49号",
+          "title": "動産の取得について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/54242.html",
+          "summary": "高機能消防指令センター・消防救急デジタル無線設備機器の動産取得。取得金額10億8,350万円、納入期限は令和10年3月31日。"
+        },
+        {
+          "id": "2026-08-meeting4-5",
+          "number": "議員提出議案第2号",
+          "title": "特別自治市制度に関する十分な議論を尽くすことを求める意見書について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/54242.html",
+          "summary": "横浜・川崎・相模原が目指す特別自治市制度について、周辺自治体・県全体への影響が示されないままの法制化に反対し、十分な議論を求める意見書。",
+          "discussion": "全員賛成で可決されたと報道資料にあります。"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/54242.html"
+      ]
+    },
+    {
+      "id": "2026-09-meeting5",
+      "name": "令和8年第5回会議（9月定例会議）",
+      "type": "定例会議",
+      "startDate": "2026-08-27",
+      "endDate": "2026-10-05",
+      "status": "held",
+      "overview": "令和7年度決算8件の認定（一般会計は歳入1,202億8,788万円・歳出1,137億9,421万円、賛成25・反対1）とセーフシティあつぎ推進条例の制定など47件を審議。陳情3件を採択し意見書を可決、8件は不採択。一般質問22人。",
+      "bills": [
+        {
+          "id": "2026-09-meeting5-1",
+          "number": "報告第15号",
+          "title": "令和7年度厚木市一般会計継続費精算報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-2",
+          "number": "報告第16号",
+          "title": "令和7年度厚木市公共下水道事業会計継続費精算報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-3",
+          "number": "報告第17号",
+          "title": "令和3年度から令和6年度までの決算に基づく厚木市健全化判断比率の修正について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-4",
+          "number": "報告第18号",
+          "title": "令和7年度決算に基づく厚木市健全化判断比率について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-5",
+          "number": "報告第19号",
+          "title": "令和7年度決算に基づく厚木市病院事業資金不足比率について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-6",
+          "number": "報告第20号",
+          "title": "令和7年度決算に基づく厚木市公共下水道事業資金不足比率について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-7",
+          "number": "報告第21号",
+          "title": "専決処分の報告について（工事請負契約の変更）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-8",
+          "number": "報告第22号",
+          "title": "専決処分の報告について（厚木市認可地縁団体印鑑条例の一部を改正する条例）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/54421.html"
+        },
+        {
+          "id": "2026-09-meeting5-9",
+          "number": "議案第50号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-10",
+          "number": "議案第51号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-11",
+          "number": "議案第52号",
+          "title": "令和7年度厚木市一般会計歳入歳出決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成25・反対1",
+          "summary": "令和7年度一般会計決算。歳入1,202億8,788万4,515円、歳出1,137億9,421万7,215円、実質収支56億9,001万6,756円。",
+          "discussion": "決算分科会（9月17〜25日）で所管別審査が行われ、10月2日の予算決算常任委員会で質疑・討論・採決。賛成25・反対1で認定されました。"
+        },
+        {
+          "id": "2026-09-meeting5-12",
+          "number": "議案第53号",
+          "title": "令和7年度厚木市公共用地取得事業特別会計歳入歳出決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成25・反対1"
+        },
+        {
+          "id": "2026-09-meeting5-13",
+          "number": "議案第54号",
+          "title": "令和7年度厚木市後期高齢者医療事業特別会計歳入歳出決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成25・反対1"
+        },
+        {
+          "id": "2026-09-meeting5-14",
+          "number": "議案第55号",
+          "title": "令和7年度厚木市国民健康保険事業特別会計歳入歳出決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成25・反対1"
+        },
+        {
+          "id": "2026-09-meeting5-15",
+          "number": "議案第56号",
+          "title": "令和7年度厚木市介護保険事業特別会計歳入歳出決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成25・反対1"
+        },
+        {
+          "id": "2026-09-meeting5-16",
+          "number": "議案第57号",
+          "title": "令和7年度厚木市学校給食事業特別会計歳入歳出決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成26・反対0"
+        },
+        {
+          "id": "2026-09-meeting5-17",
+          "number": "議案第58号",
+          "title": "令和7年度厚木市病院事業会計決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成26・反対0"
+        },
+        {
+          "id": "2026-09-meeting5-18",
+          "number": "議案第59号",
+          "title": "令和7年度厚木市公共下水道事業会計決算について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成26・反対0"
+        },
+        {
+          "id": "2026-09-meeting5-19",
+          "number": "議案第60号",
+          "title": "セーフシティあつぎ推進条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+          "vote": "賛成26・反対0",
+          "summary": "セーフコミュニティから「セーフシティあつぎ」へ発展的に移行し、安心安全なまちづくりを総合的・計画的に推進する条例。基本理念、市の責務、市民・関係団体の役割、推進基本計画、重点分野（けが予防・交通安全・治安・防災）等を定めます。",
+          "discussion": "環境教育常任委員会では、制定で何が変わるか、評価の客観性とサイクル（令和10年度中間・12年度最終評価想定）、認証費用（5年で約1,300万円）の使途変更、市民への周知が問われ、理事者は連携・検証改善や活動支援への活用等を答弁。委員会は賛成全員、本会議も賛成26・反対0で可決されました。"
+        },
+        {
+          "id": "2026-09-meeting5-20",
+          "number": "議案第61号",
+          "title": "厚木市市税条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-21",
+          "number": "議案第62号",
+          "title": "厚木市立老人憩の家条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-22",
+          "number": "議案第63号",
+          "title": "厚木市斎場条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-23",
+          "number": "議案第64号",
+          "title": "厚木市住みよいまちづくり条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-24",
+          "number": "議案第65号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-25",
+          "number": "議案第66号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-26",
+          "number": "議案第67号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-27",
+          "number": "議案第68号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-28",
+          "number": "議案第69号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-29",
+          "number": "議案第70号",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-30",
+          "number": "議案第71号",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-31",
+          "number": "議案第72号",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-32",
+          "number": "議案第73号",
+          "title": "令和8年度厚木市一般会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-33",
+          "number": "議案第74号",
+          "title": "令和8年度厚木市国民健康保険事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-34",
+          "number": "議案第75号",
+          "title": "令和8年度厚木市介護保険事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-35",
+          "number": "議案第76号",
+          "title": "令和8年度厚木市病院事業会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-36",
+          "number": "議案第77号",
+          "title": "監査委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-37",
+          "number": "陳情第4号",
+          "title": "厚木市内の奥山再生推進に関する陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-38",
+          "number": "陳情第5号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める意見書を国に提出することを求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-39",
+          "number": "陳情第6号",
+          "title": "戸籍事務における請求主義の遵守及び手数料条例の適正な執行を求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-40",
+          "number": "陳情第7号",
+          "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-41",
+          "number": "陳情第8号",
+          "title": "地方税財政制度における新たな行政課題への的確な対応を求める意見書を国に提出することを求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-42",
+          "number": "陳情第9号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-43",
+          "number": "陳情第10号",
+          "title": "消費税率を一律5％以下への引下げを求める意見書を国に提出することを求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-44",
+          "number": "陳情第11号",
+          "title": "インボイス制度の廃止並びに2割特例及び8割控除を縮小・廃止しないことを求める意見書を国に提出することを求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-45",
+          "number": "議員提出議案第3号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める意見書について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-46",
+          "number": "議員提出議案第4号",
+          "title": "非核三原則の尊重と堅持を求める意見書について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        },
+        {
+          "id": "2026-09-meeting5-47",
+          "number": "議員提出議案第5号",
+          "title": "地方税財政制度における新たな行政課題への的確な対応を求める意見書について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "髙橋豊",
+          "kind": "一般質問",
+          "topic": "市長の政治姿勢（在任期間の総括、課題、2期目への出馬）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "髙村真和",
+          "kind": "一般質問",
+          "topic": "幼児教育への支援／若宮公園／カーボンニュートラル／定住促進",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "栗山香代子",
+          "kind": "一般質問",
+          "topic": "本庁舎敷地跡地の多目的アリーナ整備／市民の移動手段の確保（地域公共交通、かなちゃんパス）／介護保険（令和9年度制度改正）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "川口仁",
+          "kind": "一般質問",
+          "topic": "防災対策（防災DX、防災備蓄品、防災工事費助成）／障がい者施策（医療費助成拡充）／部活動の地域展開",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "田口孝男",
+          "kind": "一般質問",
+          "topic": "官民連携による防災力の強化（災害協定、バス車両の避難活用）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "井上武",
+          "kind": "一般質問",
+          "topic": "中心市街地活性化（本厚木駅北口・南口ロータリー、寿町通り、複合施設あつめき）／カスタマーハラスメント対策／幼児教育・保育環境の充実（こども誰でも通園制度）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "望月真実",
+          "kind": "一般質問",
+          "topic": "住民票等申請業務におけるDX推進と市民サービスの最適化／「包括的教育バウチャー制度」の導入／学びの多様化学校",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "渡辺貞雄",
+          "kind": "一般質問",
+          "topic": "厚木の防災力強化／厚木の消防力強化（厚木消防署本署建て替え）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "小島まさひろ",
+          "kind": "一般質問",
+          "topic": "教育バウチャー／金融教育（契約トラブル、詐欺対策アプリ）／農業施策（スモールビジネス型農業）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "寺岡まゆみ",
+          "kind": "一般質問",
+          "topic": "福祉施設事業（有償ボランティア「スケッター」）／高齢者等外出支援（かなちゃんパス、タクシー利用券、地域コミュニティ交通）／通知・広報（広報あつぎ月1回発行）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "高橋伸也",
+          "kind": "一般質問",
+          "topic": "厚木市自主防災隊の防災訓練／地域コミュニティ交通／介護保険制度（地域密着型サービス）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "山口保子",
+          "kind": "一般質問",
+          "topic": "公的年金制度の現状／高齢者支援の現状",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "遠藤浩一",
+          "kind": "一般質問",
+          "topic": "若者支援／改正道路交通法施行令（生活道路の法定速度引下げ）／生成AI（情報モラル・依存）／災害対応（災害関連死）／交通空白／声の権利（生成AIによるパブリシティ権侵害）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "髙田浩",
+          "kind": "一般質問",
+          "topic": "市役所跡地のアリーナ建設計画（費用対効果）／財政（運営）／コミュニティ交通／介護（新たな視点のアンケート調査）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "白川美作江",
+          "kind": "一般質問",
+          "topic": "疾病予防（非結核性抗酸菌症、RSウイルスワクチン、インフルエンザ・新型コロナ、呼吸器感染症予防週間）／障害福祉政策（地域生活支援拠点、相談支援）／空き家となるおそれがある土地・建物",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "津森えりか",
+          "kind": "一般質問",
+          "topic": "市民との協働による脱炭素の取組／発達面で配慮を必要とする幼児への支援体制",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "髙橋知己",
+          "kind": "一般質問",
+          "topic": "災害への備え（豪雨災害、感震ブレーカー）／子育てと就労の両立（DX、放課後児童クラブ、0〜2歳児保育料、小学校開門前の居場所）／道路のメンテナンス（除草・清掃・しゅんせつ・路面打ち換え）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "いわさきかずや",
+          "kind": "一般質問",
+          "topic": "駐輪場・駐車場の整備（本厚木駅周辺）／シティプロモーション（御当地ナンバー「厚木」）／市で行われる審議会・委員会等／家庭系ごみの減量／イベント等における議員来賓等／外国人児童・生徒（礼拝、統一ルール）／行事等における議員来賓等（教育行政）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "石井芳隆",
+          "kind": "一般質問",
+          "topic": "農地（農業継続対策）／地域団体の活動拠点の支援（単位自治会）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "名切文梨",
+          "kind": "一般質問",
+          "topic": "災害対策（本市の備え）／平和教育（平和記念（祈念）式典参列）／厚木市立病院（患者・家族のための医療・看護、委託業務運営）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "髙田昌慶",
+          "kind": "一般質問",
+          "topic": "子どもが安心して成長できる環境整備（学校外教育機会の格差、子ども関係窓口集約化、猛暑下の弁当管理、見守り端末）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        },
+        {
+          "member": "奈良直史",
+          "kind": "一般質問",
+          "topic": "あつぎフィルム・コミッション／道路（上今泉岡津古久線、厚木環状2号線、厚木秦野道路、道路冠水、はみ出た樹木）／退職自衛官の雇用／犯罪の低年齢化",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/54422.html"
+      ],
+      "notes": "一般質問の答弁要旨はあつぎ市議会だよりに掲載されていますが、個別の転記は未実施のため、ここでは通告項目のみ掲載しています。"
+    },
+    {
+      "id": "2026-12-meeting6",
+      "name": "令和8年第6回会議（12月定例会議）",
+      "type": "定例会議",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-22",
+      "status": "ongoing",
+      "overview": "11月30日から12月22日まで開催中。未来へつなぐ健康づくり条例案、給与・報酬関係条例改正、動産取得14件、補正予算7件など39件が上程され、議決は最終日12月22日の予定です。一般質問21人（12月4・7・8日）。",
+      "bills": [
+        {
+          "id": "2026-12-meeting6-1",
+          "number": "報告第23号",
+          "title": "専決処分の報告について（厚木市情報公開条例及び厚木市個人情報保護条例の一部を改正する条例）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-2",
+          "number": "報告第24号",
+          "title": "専決処分の報告について（厚木市下水道条例の一部を改正する条例）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-3",
+          "number": "議案第78号",
+          "title": "厚木市未来へつなぐ健康づくり条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-4",
+          "number": "議案第79号",
+          "title": "厚木市心身障害者医療費の助成に関する条例等の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-5",
+          "number": "議案第80号",
+          "title": "厚木市職員の給与に関する条例及び厚木市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-6",
+          "number": "議案第81号",
+          "title": "厚木市常勤特別職職員の給与及び旅費に関する条例及び厚木市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-7",
+          "number": "議案第82号",
+          "title": "厚木市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-8",
+          "number": "議案第83号",
+          "title": "厚木市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-9",
+          "number": "議案第84号",
+          "title": "厚木市国民健康保険条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-10",
+          "number": "議案第85号",
+          "title": "厚木市下水道条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-11",
+          "number": "議案第86号",
+          "title": "厚木市火災予防条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-12",
+          "number": "議案第87号",
+          "title": "厚木市立病院の診療費等に関する条例の一部を改正する条例について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-13",
+          "number": "議案第88号",
+          "title": "工事請負契約の締結について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-14",
+          "number": "議案第89号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-15",
+          "number": "議案第90号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-16",
+          "number": "議案第91号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-17",
+          "number": "議案第92号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-18",
+          "number": "議案第93号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-19",
+          "number": "議案第94号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-20",
+          "number": "議案第95号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-21",
+          "number": "議案第96号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-22",
+          "number": "議案第97号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-23",
+          "number": "議案第98号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-24",
+          "number": "議案第99号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-25",
+          "number": "議案第100号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-26",
+          "number": "議案第101号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-27",
+          "number": "議案第102号",
+          "title": "動産の取得について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-28",
+          "number": "議案第103号",
+          "title": "厚木市立いこいの家指定管理者の指定について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-29",
+          "number": "議案第104号",
+          "title": "厚木市立社会教育集会所指定管理者の指定について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-30",
+          "number": "議案第105号",
+          "title": "厚木市営体育施設指定管理者の指定について",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-31",
+          "number": "議案第106号",
+          "title": "令和8年度厚木市一般会計補正予算（第3号）",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-32",
+          "number": "議案第107号",
+          "title": "令和8年度厚木市後期高齢者医療事業特別会計補正予算（第1号）",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-33",
+          "number": "議案第108号",
+          "title": "令和8年度厚木市国民健康保険事業特別会計補正予算（第2号）",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-34",
+          "number": "議案第109号",
+          "title": "令和8年度厚木市介護保険事業特別会計補正予算（第2号）",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-35",
+          "number": "議案第110号",
+          "title": "令和8年度厚木市学校給食事業特別会計補正予算（第1号）",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-36",
+          "number": "議案第111号",
+          "title": "令和8年度厚木市病院事業会計補正予算（第2号）",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-37",
+          "number": "議案第112号",
+          "title": "令和8年度厚木市公共下水道事業会計補正予算（第2号）",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-38",
+          "number": "陳情第12号",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        },
+        {
+          "id": "2026-12-meeting6-39",
+          "number": "陳情第13号",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "審議中（未議決）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r8gian_2/55621.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "神子雅人",
+          "kind": "一般質問",
+          "topic": "新たな交流拠点としての多目的アリーナ整備／人口減少社会における官民の人材確保",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "川口仁",
+          "kind": "一般質問",
+          "topic": "物価高騰／災害時の避難支援（要配慮者）／公園・緑地の管理（北部地区公園、宮の里たぬきの森緑地）／熱中症対策（冷水器設置）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "髙村真和",
+          "kind": "一般質問",
+          "topic": "本厚木駅北口周辺のまちづくり／自然災害（防災・減災）／交通安全対策（自転車交通反則通告制度、高齢者）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "小島まさひろ",
+          "kind": "一般質問",
+          "topic": "災害対策（災害死ゼロ、災害関連死）／人口減少／健康管理（運動プログラム）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "栗山香代子",
+          "kind": "一般質問",
+          "topic": "国民健康保険（来年度保険料見込み）／本庁舎敷地跡地の多目的アリーナ／市職員（採用、会計年度任用職員）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "田口孝男",
+          "kind": "一般質問",
+          "topic": "セーフシティあつぎ／第2次厚木市交通安全推進計画／交通安全指導員",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "遠藤浩一",
+          "kind": "一般質問",
+          "topic": "防災・減災対策（防災大臣の緊急要請）／固定資産税課税方法（市街化調整区域内の農業用施設用地）／移住・定住促進（住宅取得支援、空き家マッチング）／多文化共生社会の構築／改正公職選挙法",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "高橋伸也",
+          "kind": "一般質問",
+          "topic": "宮の里地区の自然環境／子育て施策（保育料無償化拡充）／インフルエンザ対策／現市庁舎敷地跡地の活用（アリーナ、民間連携）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "髙田昌慶",
+          "kind": "一般質問",
+          "topic": "複合施設あつめき周辺の整備（バスセンター、議員駐車区画）／高齢者福祉サービスの見直し／子ども・子育て支援（家賃支援、遊び場、こども性暴力防止法）／公民館区と小学校区の一致",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "堀江克己",
+          "kind": "一般質問",
+          "topic": "企業誘致／土地区画整理事業／複合施設あつめき整備事業／多目的アリーナ整備基本計画／本厚木駅周辺歩いて楽しいまちづくり推進計画",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "寺岡まゆみ",
+          "kind": "一般質問",
+          "topic": "資源循環推進（戸別収集、食品廃棄物資源化、紙おむつ、環境センター跡地）／市内フードバンク等",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "望月真実",
+          "kind": "一般質問",
+          "topic": "市民を守る施策（ハラスメント防止条例）／職員の配置及び確保（メルカリ出品、重機運転要員）／複合施設あつめきの開館に向けたスペース活用／経済的な学びの支援（包括的教育バウチャー、不登校児童・生徒の給食費相当額）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "髙橋知己",
+          "kind": "一般質問",
+          "topic": "災害時の衛生環境の確保（市が管理するトイレ）／駅周辺の交通環境の改善（企業等・一般送迎車両）／部活動の地域展開",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "井上武",
+          "kind": "一般質問",
+          "topic": "外郭団体／道路行政（元町交差点、岡田団地周辺道路）／子育て支援（保育所、放課後児童クラブ）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "松田則康",
+          "kind": "一般質問",
+          "topic": "教育行政・本市の状況（小中一貫教育、全国学力・学習状況調査、いじめ・不登校、学校給食の地産地消）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "渡辺貞雄",
+          "kind": "一般質問",
+          "topic": "山口市長2期目への挑戦／獣害対策（熊の出没）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "髙田浩",
+          "kind": "一般質問",
+          "topic": "市役所跡地のアリーナ建設計画（経営）／厚木市の財政（財政見える化ダッシュボード、今後の財政）／災害対策／教育委員会の教職員（在籍期間）／私のこれまでの質問・提案（進捗）／市職員らと私が行った視察（成果）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "津森えりか",
+          "kind": "一般質問",
+          "topic": "こども性暴力防止法への対応／外部人材の登用・協働／市内事業者の事業承継",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "奈良直史",
+          "kind": "一般質問",
+          "topic": "インフラ整備（維持管理予算、令和9年度予算編成方針）／入札契約制度の改善／道路（市東側・市外の渋滞）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "いわさきかずや",
+          "kind": "一般質問",
+          "topic": "加入率減少が続く自治会／AIの活用／本市事業推進の加速（人事評価含む）／家庭系ごみの減量化／契約書の確認／教材（選定方法、チェック機能）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        },
+        {
+          "member": "名切文梨",
+          "kind": "一般質問",
+          "topic": "防災（水害、避難所のプライベート間仕切り）／学校給食の食材費高騰／発達に特性のある児童・生徒への理解促進／厚木市立病院・信頼される健全な運営（偽装請負、不正請求返金、懇親会会費）",
+          "sourceUrl": "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.atsugi.kanagawa.jp/shigikai/4/10/55529.html",
+        "https://www.city.atsugi.kanagawa.jp/shigikai/4/1/55571.html"
+      ],
+      "notes": "会期中のため、議案の議決結果と議員別賛否は未公表です。一般質問は通告項目のみ掲載しています。最終日は12月22日の予定です。"
+    },
+    {
+      "id": "2027-02-meeting-planned",
+      "name": "令和9年2月定例会議（予定）",
+      "type": "定例会議",
+      "status": "upcoming",
+      "overview": "通年会期制のため、令和9年の会期は1月1日から始まります。2月定例会議は開催予定としてのみ触れ、資料は入れていません。",
+      "bills": [],
+      "questions": []
+    }
+  ],
+  "members": [
+    {
+      "name": "津森えりか",
+      "faction": "無会派",
+      "note": "議席1番"
+    },
+    {
+      "name": "いわさきかずや",
+      "faction": "あつぎ一新",
+      "note": "議席2番"
+    },
+    {
+      "name": "小島まさひろ",
+      "faction": "あつぎ一新",
+      "note": "議席3番"
+    },
+    {
+      "name": "堀江克己",
+      "faction": "ネクストあつぎ",
+      "note": "議席4番"
+    },
+    {
+      "name": "望月真実",
+      "faction": "新政あつぎ",
+      "note": "議席5番"
+    },
+    {
+      "name": "髙村真和",
+      "faction": "新政あつぎ",
+      "note": "議席6番"
+    },
+    {
+      "name": "髙橋知己",
+      "faction": "新政あつぎ",
+      "note": "議席7番"
+    },
+    {
+      "name": "髙田昌慶",
+      "faction": "あつぎの会",
+      "note": "議席8番"
+    },
+    {
+      "name": "高橋伸也",
+      "faction": "あつぎの会",
+      "note": "議席9番"
+    },
+    {
+      "name": "栗山香代子",
+      "faction": "無会派",
+      "note": "議席10番"
+    },
+    {
+      "name": "山口保子",
+      "faction": "ネクストあつぎ",
+      "note": "議席11番"
+    },
+    {
+      "name": "奈良直史",
+      "faction": "ネクストあつぎ",
+      "note": "議席12番"
+    },
+    {
+      "name": "田口孝男",
+      "faction": "ネクストあつぎ",
+      "note": "議席13番"
+    },
+    {
+      "name": "白川美作江",
+      "faction": "公明党",
+      "note": "議席14番"
+    },
+    {
+      "name": "遠藤浩一",
+      "faction": "公明党",
+      "note": "議席15番"
+    },
+    {
+      "name": "山崎由枝",
+      "faction": "公明党",
+      "note": "議席16番",
+      "role": "副議長"
+    },
+    {
+      "name": "松本樹影",
+      "faction": "あつぎみらい",
+      "note": "議席17番"
+    },
+    {
+      "name": "名切文梨",
+      "faction": "あつぎの会",
+      "note": "議席18番"
+    },
+    {
+      "name": "髙田浩",
+      "faction": "無会派",
+      "note": "議席19番"
+    },
+    {
+      "name": "髙橋豊",
+      "faction": "ネクストあつぎ",
+      "note": "議席20番"
+    },
+    {
+      "name": "瀧口慎太郎",
+      "faction": "ネクストあつぎ",
+      "note": "議席21番",
+      "role": "議長"
+    },
+    {
+      "name": "神子雅人",
+      "faction": "ネクストあつぎ",
+      "note": "議席22番"
+    },
+    {
+      "name": "寺岡まゆみ",
+      "faction": "公明党",
+      "note": "議席23番"
+    },
+    {
+      "name": "川口仁",
+      "faction": "公明党",
+      "note": "議席24番"
+    },
+    {
+      "name": "渡辺貞雄",
+      "faction": "あつぎみらい",
+      "note": "議席25番"
+    },
+    {
+      "name": "松田則康",
+      "faction": "あつぎみらい",
+      "note": "議席26番"
+    },
+    {
+      "name": "井上武",
+      "faction": "きずな",
+      "note": "議席27番"
+    },
+    {
+      "name": "石井芳隆",
+      "faction": "きずな",
+      "note": "議席28番"
+    }
+  ],
+  "memberNote": "定数28人・現員28人（任期は令和5年8月1日〜令和9年7月31日）。議長は瀧口慎太郎議員、副議長は山崎由枝議員です（副議長は8月6日の第4回会議で望月真実議員から交代）。",
+  "sources": [
+    {
+      "label": "厚木市議会 公式サイト",
+      "url": "https://www.city.atsugi.kanagawa.jp/shigikai/"
+    },
+    {
+      "label": "議決結果一覧（公式）",
+      "url": "https://www.city.atsugi.kanagawa.jp/shigikai/3/index.html"
+    },
+    {
+      "label": "会議の日程一覧（公式）",
+      "url": "https://www.city.atsugi.kanagawa.jp/shigikai/4/index.html"
+    },
+    {
+      "label": "議員名簿（公式）",
+      "url": "https://www.city.atsugi.kanagawa.jp/soshiki/gikaisomuka/6/8898.html"
+    },
+    {
+      "label": "あつぎ市議会だより 令和8年度一覧（公式）",
+      "url": "https://www.city.atsugi.kanagawa.jp/shigikai/1/1/51848.html"
+    },
+    {
+      "label": "市議会の運営・通年会期制（公式）",
+      "url": "https://www.city.atsugi.kanagawa.jp/shigikai/12/2/15719.html"
+    }
+  ]
+}
